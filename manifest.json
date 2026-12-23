@@ -140,6 +140,14 @@
     "overview": "Le sigle degli anime sulle pagine di Jellyfin.",
     "versions": [
       {
+        "version": "2.2.1.1",
+        "changelog": "Corregge una stagione che poteva perdere le sigle appena scaricate: quando Jellyfin rilegge la cartella dà a una stagione senza data quella dell'episodio più vecchio che ci trova, anche se è un file con la numerazione di un'altra stagione, e così Bleach: Thousand-Year Blood War finiva nel 2005 e restava senza abbinamento. Ora quella data viene ignorata e al controllo successivo le sigle mancanti tornano. Dopo Check now la pagina mostra subito il controllo in corso. Richiede Jellyfin 12.0 o successivo.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/KometaThemes/releases/download/v2.2.1.1/KometaThemes.zip",
+        "checksum": "3fbb5881fe413c6786e6fea93086491e",
+        "timestamp": "2026-12-23T16:23:24Z"
+      },
+      {
         "version": "2.2.1.0",
         "changelog": "Un anime che animethemes.moe non ha non è più un vicolo cieco: la sua pagina ha il pulsante Add from YouTube, che porta dritto al campo per incollare il link, con accanto la ricerca su YouTube già pronta per quell'anime; se i link YouTube sono spenti spiega cosa sono e propone di accenderli. Dopo aver aggiunto le sue sigle l'anime risulta pronto invece di restare segnalato a ogni controllo, e KometaThemes continua a cercarlo su animethemes.moe. Il numero proposto per una sigla aggiunta è il primo libero. Nel progetto: test automatici per gli abbinamenti fatti e tolti a mano, un controllo settimanale che animethemes.moe risponda ancora al plugin e prove anche su Jellyfin 12.3 e 12.4. Comprende la 2.2.0.0, che ha fatto tornare a funzionare KometaThemes dopo la chiusura della vecchia API di animethemes.moe. Richiede Jellyfin 12.0 o successivo.",
         "targetAbi": "12.0.0.0",
