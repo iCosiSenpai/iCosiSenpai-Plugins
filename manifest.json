@@ -140,6 +140,14 @@
     "overview": "Le sigle degli anime sulle pagine di Jellyfin.",
     "versions": [
       {
+        "version": "2.2.1.0",
+        "changelog": "Un anime che animethemes.moe non ha non è più un vicolo cieco: la sua pagina ha il pulsante Add from YouTube, che porta dritto al campo per incollare il link, con accanto la ricerca su YouTube già pronta per quell'anime; se i link YouTube sono spenti spiega cosa sono e propone di accenderli. Dopo aver aggiunto le sue sigle l'anime risulta pronto invece di restare segnalato a ogni controllo, e KometaThemes continua a cercarlo su animethemes.moe. Il numero proposto per una sigla aggiunta è il primo libero. Nel progetto: test automatici per gli abbinamenti fatti e tolti a mano, un controllo settimanale che animethemes.moe risponda ancora al plugin e prove anche su Jellyfin 12.3 e 12.4. Comprende la 2.2.0.0, che ha fatto tornare a funzionare KometaThemes dopo la chiusura della vecchia API di animethemes.moe. Richiede Jellyfin 12.0 o successivo.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/KometaThemes/releases/download/v2.2.1.0/KometaThemes.zip",
+        "checksum": "da7cb4715c073b2cf9c9aa404d994d35",
+        "timestamp": "2026-12-23T15:25:01Z"
+      },
+      {
         "version": "2.2.0.0",
         "changelog": "KometaThemes torna a funzionare: a novembre 2026 animethemes.moe ha spento l'API REST letta da tutte le versioni precedenti, che da allora non trovavano più nulla di nuovo. Ora legge la nuova API GraphQL: voci e file sono gli stessi, quindi ciò che è già nelle cartelle non viene riscaricato. Quando il sito non risponde la pagina lo dice, con il motivo e il pulsante Try again; il controllo si ferma subito, risulta fallito nelle attività pianificate e non tocca i file. Nuovi: Try all again per gli anime che richiedono attenzione, filtro No themes, ricerca senza accenti, attività divisa per giorno con filtri, numero di file e spazio occupato, anime e scheda che restano aperti dopo un ricaricamento, mappa degli episodi più leggibile. Corretti: una risposta incompleta non vale più come «non trovato»; un controllo interrotto conserva ciò che ha scaricato; una cartella non scrivibile dà un solo errore chiaro; le sigle aggiunte da te vengono riconosciute; le impostazioni più severe sostituiscono anche i file già scaricati; le stagioni in più parti (fino a quattro, come Bleach: Thousand-Year Blood War) sono abbinate per intero; una stagione abbinata a mano riceve le sue sigle anche se la serie non ha riscontro; togliere un abbinamento sbagliato toglie anche le sue sigle; le modifiche fatte dopo il primo salvataggio delle impostazioni non vanno più perse. Migliorati uso da tastiera, accessibilità e schermi piccoli. Richiede Jellyfin 12.0 o successivo.",
         "targetAbi": "12.0.0.0",
