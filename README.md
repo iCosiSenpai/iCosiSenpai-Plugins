@@ -25,3 +25,5 @@ Per aggiungere questa repository al tuo server Jellyfin e poter installare i plu
 Se riscontri problemi o hai suggerimenti per uno dei plugin, apri una Issue nella repository specifica del plugin:
 - [AnimeClick Plugin](https://github.com/iCosiSenpai/jellyfin-plugin-animeclick)
 - [KometaThemes Plugin](https://github.com/iCosiSenpai/KometaThemes)
+
+Per una domanda o due chiacchiere c'è la **[Senpai's Clubroom su Discord](https://discord.gg/4jWhecrNgd)**.
