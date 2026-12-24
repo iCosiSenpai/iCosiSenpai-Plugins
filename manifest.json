@@ -191,6 +191,14 @@
     "imageUrl": "https://raw.githubusercontent.com/iCosiSenpai/neverfin/main/assets/catalog.png",
     "versions": [
       {
+        "version": "0.3.0.0",
+        "changelog": "Ognuno decide dove arrivano i propri messaggi. Nuova pagina personale per tutti gli utenti, all’indirizzo del tuo Jellyfin seguito da /NeverFin: si entra con il proprio account, si collegano i canali, si manda una prova, si sceglie la lingua. Nuovi canali: ntfy (pubblico o su un tuo server), Discord ed email, ognuno con la sua guida. Nuovo “Prova e correggi”: guarda che cosa direbbe NeverFin di una stagione e, se sbaglia, indica l’anime, l’opera o il capitolo giusto. L’aggiornamento conserva bot, telefoni collegati e messaggi in attesa. Versione di prova: Telegram, Discord ed email non sono ancora stati provati con account veri.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.3.0/neverfin_0.3.0.0.zip",
+        "checksum": "43e16e4b3676f087ffadbf313a8c8bfb",
+        "timestamp": "2026-12-24T17:46:36Z"
+      },
+      {
         "version": "0.2.0.0",
         "changelog": "Prima versione completa: quando finisci una stagione di un anime, un messaggio su Telegram ti dice da quale capitolo e volume continuare a leggere, quanto manca, se l'opera è conclusa e che cosa guardare dopo, con ciò che hai già in libreria. Una guida nella pagina del plugin collega bot e telefono in circa tre minuti. Se i dati non sono sicuri, il messaggio lo dice invece di indovinare. Versione di prova: per ora i telefoni li collega l'amministratore, e le associazioni sbagliate non si correggono ancora a mano.",
         "targetAbi": "12.0.0.0",
