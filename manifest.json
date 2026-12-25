@@ -191,6 +191,14 @@
     "imageUrl": "https://raw.githubusercontent.com/iCosiSenpai/neverfin/main/assets/catalog.png",
     "versions": [
       {
+        "version": "0.7.0.0",
+        "changelog": "Se vuoi, un’AI scrive le prime righe del messaggio e la riga sullo schermo. I dati li mette sempre NeverFin: ogni testo passa un controllo, e se contiene un numero, un titolo o un link inventato parte il messaggio normale. Una guida per ogni servizio: Claude, OpenAI, DeepSeek, OpenCode, Ollama in casa o nel cloud, o uno compatibile. Scegli tono, istruzioni e un limite di richieste al giorno; nella pagina vedi tutto quello che l’AI riceve. Se non la accendi non cambia niente. L’aggiornamento conserva tutto. Versione di prova: con un account vero è provato solo DeepSeek; i modelli molto piccoli di Ollama non passano il controllo; Telegram, Discord ed email non sono ancora provati con account veri.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.7.0/neverfin_0.7.0.0.zip",
+        "checksum": "1d278c044befeff2e16df20d37cfa4a5",
+        "timestamp": "2026-12-25T00:27:49Z"
+      },
+      {
         "version": "0.6.0.0",
         "changelog": "Segui una serie e ricevi un messaggio solo quando cambia qualcosa davvero: un seguito annunciato, una data, un’uscita, l’arrivo nella tua libreria, un nuovo volume. Ogni cosa una volta sola. Su Telegram ci sono i pulsanti Seguila, Già letto e Non mi interessa; le stesse scelte stanno nella tua pagina, in “Le tue serie”, e valgono per tutta la storia. Se nella libreria mancano gli ultimi episodi, il messaggio dice quali. Chi ha l’account disattivato non riceve più niente. L’aggiornamento conserva tutto; le serie finite prima non sono nell’elenco. Versione di prova: Telegram, Discord ed email non sono ancora provati con account veri.",
         "targetAbi": "12.0.0.0",
