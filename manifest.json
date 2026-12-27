@@ -191,6 +191,14 @@
     "imageUrl": "https://raw.githubusercontent.com/iCosiSenpai/neverfin/main/assets/catalog.png",
     "versions": [
       {
+        "version": "0.11.3.0",
+        "changelog": "Corretto: dentro Jellyfin la pagina poteva restare ancora ferma sul logo, per due motivi esterni a NeverFin. Entrando e uscendo dalle pagine, a volte Jellyfin inciampa e non dice alla pagina che è stata aperta; e carica lo script dei plugin in un modo che il browser, o una sua estensione, può rifiutare senza dirlo. Ora NeverFin parte da solo e non dipende più da nessuno dei due. Se proprio non riesce ad aprirsi lo dice subito, con il motivo e un collegamento a NeverFin da solo. L’aggiornamento conserva tutto.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.11.3/neverfin_0.11.3.0.zip",
+        "checksum": "001d82ac3cdbd932df95b2e05883a057",
+        "timestamp": "2026-12-27T21:13:50Z"
+      },
+      {
         "version": "0.11.2.0",
         "changelog": "Corretto: la pagina poteva restare ferma sul logo per sempre, quando uno dei suoi file si perdeva per strada o era quello vecchio tenuto dal browser o da un servizio come Cloudflare. Ora ogni versione ha indirizzi tutti suoi, quindi vecchio e nuovo non si mescolano, e se qualcosa non arriva NeverFin riprova da solo. Se proprio non riesce ad aprirsi lo dice e mostra “Riprova”. Provato anche con il motore di Safari. L’aggiornamento conserva tutto.",
         "targetAbi": "12.0.0.0",
